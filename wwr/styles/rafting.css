@@ -3,6 +3,15 @@
     --secondary-color: #ffd166;
     --accent1-color: #1d3540;
     --accent2-color: #f4d58d;
+    --light-bg: #ffffff;
+    --subtle-bg: #f7f7f7;
+    --button-bg: #f0f4f5;
+    --dark-text: #111111;
+    --muted-text: #595959;
+    --border-color: #59686f;
+    --hero-title-bg: #1d3540e0;
+    --hero-article-bg: #1d3540f0;
+    --clear-bg: #00000000;
     --heading-font: "Times New Roman", "Georgia", serif;
     --body-font: Arial, Helvetica, sans-serif;
 }
@@ -16,7 +25,7 @@
 body {
     font-family: var(--body-font);
     color: var(--accent1-color);
-    background-color: #ffffff;
+    background-color: var(--light-bg);
 }
 
 main {
@@ -63,7 +72,7 @@ header nav {
 }
 
 header nav a {
-    background-color: #ffffff;
+    background-color: var(--light-bg);
     color: var(--accent1-color);
     text-decoration: none;
     padding: 8px 16px;
@@ -73,7 +82,7 @@ header nav a {
 
 header nav a:hover {
     background-color: var(--accent2-color);
-    color: #111111;
+    color: var(--dark-text);
 }
 
 .socialmedia a {
@@ -96,8 +105,8 @@ h1 {
     width: 100%;
     padding: 16px;
     text-align: center;
-    background-color: rgba(29, 53, 64, 0.88);
-    color: #ffffff;
+    background-color: var(--hero-title-bg);
+    color: var(--light-bg);
 }
 
 .hero article img {
@@ -110,7 +119,7 @@ h1 {
     bottom: 5px;
     left: 5px;
     right: 5px;
-    background-color: rgba(29, 53, 64, 0.94);
+    background-color: var(--hero-article-bg);
     color: var(--secondary-color);
 }
 
@@ -198,7 +207,7 @@ footer {
     display: grid;
     grid-template-columns: 1fr auto;
     align-items: center;
-    background-color: #ffffff;
+    background-color: var(--light-bg);
     color: var(--accent1-color);
 }
 
@@ -233,7 +242,7 @@ footer p {
 
 .contact-title {
     position: static;
-    background-color: transparent;
+    background-color: var(--clear-bg);
     color: var(--primary-color);
     padding: 8px 0;
     font-size: 1.9rem;
@@ -257,7 +266,7 @@ footer p {
 .map iframe {
     width: 100%;
     height: 360px;
-    border: 1px solid #59686f;
+    border: 1px solid var(--border-color);
     display: block;
 }
 
@@ -277,16 +286,16 @@ footer p {
 .input-group input {
     width: 100%;
     padding: 8px 10px;
-    border: 1px solid #59686f;
+    border: 1px solid var(--border-color);
     border-radius: 4px;
-    background-color: #ffffff;
-    color: #111111;
+    background-color: var(--light-bg);
+    color: var(--dark-text);
     font-family: var(--body-font);
 }
 
 .input-group input::placeholder,
 .message-group textarea::placeholder {
-    color: #595959;
+    color: var(--muted-text);
 }
 
 .purpose-group {
@@ -326,10 +335,10 @@ footer p {
 .message-group textarea {
     width: 100%;
     padding: 8px 10px;
-    border: 1px solid #59686f;
+    border: 1px solid var(--border-color);
     border-radius: 4px;
-    background-color: #ffffff;
-    color: #111111;
+    background-color: var(--light-bg);
+    color: var(--dark-text);
     font-family: var(--body-font);
     resize: vertical;
 }
@@ -345,7 +354,7 @@ footer p {
 .submit-btn {
     width: 100%;
     padding: 10px;
-    background-color: #f0f4f5;
+    background-color: var(--button-bg);
     color: var(--accent1-color);
     border: 1px solid var(--accent1-color);
     border-radius: 4px;
@@ -357,22 +366,22 @@ footer p {
 
 .submit-btn:hover {
     background-color: var(--primary-color);
-    color: #ffffff;
+    color: var(--light-bg);
 }
 
 .team-section {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
-    border: 1px solid #59686f;
-    background-color: #f7f7f7;
+    border: 1px solid var(--border-color);
+    background-color: var(--subtle-bg);
     padding: 16px 24px 24px 24px;
     margin: 20px 0;
 }
 
 .team-heading {
     grid-column: 1 / -1;
-    background-color: transparent;
+    background-color: var(--clear-bg);
     color: var(--primary-color);
     padding: 4px 0;
     font-size: 1.6rem;
@@ -398,7 +407,7 @@ footer p {
     width: 140px;
     height: 150px;
     object-fit: cover;
-    border: 1px solid #59686f;
+    border: 1px solid var(--border-color);
     display: block;
 }
 
